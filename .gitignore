@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.spec.bak
+
+# PyInstaller
+*.manifest
+*.spec.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test output
+test_output/
+*.mkv
+*.mp4
+*.avi
+
+# Config (user-specific)
+config.yaml
+
+# Temp
+*.tmp
+*.log
+
+# Generated test scripts
+test_*.py
+generate_*.py
+
+# Screenshots
+屏幕截图*

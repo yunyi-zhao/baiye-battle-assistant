@@ -1,0 +1,17 @@
+# === 服务端（最小依赖） ===
+websockets>=12.0
+pydantic>=2.0
+
+# === 客户端核心 ===
+PyQt6>=6.6
+pynput>=1.7
+mss>=9.0
+Pillow>=10.0
+pyyaml>=6.0
+
+# === OCR（可选，指挥端需要） ===
+# paddleocr>=3.0
+# paddlepaddle>=3.0
+
+# === 打包 ===
+pyinstaller>=6.0

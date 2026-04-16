@@ -1,0 +1,35 @@
+name: Build and Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install websockets pydantic PyQt6 pynput mss Pillow pyyaml pyinstaller
+
+      - name: Build Client
+        run: pyinstaller client.spec --clean --noconfirm
+
+      - name: Build Server
+        run: pyinstaller server.spec --clean --noconfirm
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/百业战助手.exe
+            dist/百业战服务端.exe
+          generate_release_notes: true

@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "Bash(python -c \":*)",
+      "Bash(python -m py_compile server/room.py server/timer_engine.py server/connection.py server/router.py server/main.py)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''client/ui/styles.py''\\).read\\(\\)\\); print\\(''styles.py OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''client/ui/alerts.py''\\).read\\(\\)\\); print\\(''alerts.py OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''client/ui/overlay.py''\\).read\\(\\)\\); print\\(''overlay.py OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''client/ui/styles.py'', encoding=''utf-8''\\).read\\(\\)\\); print\\(''styles.py OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''client/ui/alerts.py'', encoding=''utf-8''\\).read\\(\\)\\); print\\(''alerts.py OK''\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''client/ui/overlay.py'', encoding=''utf-8''\\).read\\(\\)\\); print\\(''overlay.py OK''\\)\")",
+      "Bash(ffprobe -v quiet -print_format json -show_format -show_streams \"C:\\\\Users\\\\yunyi\\\\Videos\\\\2026-03-08 20-05-22.mkv\")",
+      "Bash(where ffprobe:*)",
+      "Bash(where ffmpeg:*)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(ls:*)",
+      "Bash(where tesseract:*)",
+      "Bash(taskkill //F //FI \"WINDOWTITLE eq *百业战*\")",
+      "Bash(pkill -f \"server_main.py\")",
+      "Bash(pkill -f \"client_main.py\")",
+      "Bash(taskkill //F //IM python.exe)",
+      "WebSearch",
+      "WebFetch(domain:www.gamersky.com)",
+      "WebFetch(domain:m.ali213.net)",
+      "WebFetch(domain:news.17173.com)",
+      "WebFetch(domain:zhuanlan.zhihu.com)",
+      "WebFetch(domain:www.gamekee.com)",
+      "WebFetch(domain:cg.163.com)",
+      "Bash(pyinstaller server.spec --clean --noconfirm)",
+      "Bash(pyinstaller client.spec --clean --noconfirm)",
+      "Bash(find \"C:\\\\Users\\\\yunyi\\\\Desktop\\\\燕云百业战工具\" -name \"__pycache__\" -type d -exec rm -rf {} +)"
+    ]
+  }
+}
